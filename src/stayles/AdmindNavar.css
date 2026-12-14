@@ -1,0 +1,32 @@
+.nav-admin .navbar-nav {
+  gap: 0.35rem;
+}
+
+.nav-admin-logout-btn {
+  margin-left: 0.75rem;
+  padding: 0.38rem 0.85rem;
+  border: 1px solid rgba(168, 85, 247, 0.45);
+  border-radius: var(--radius-sm, 8px);
+  background: rgba(168, 85, 247, 0.14);
+  color: var(--text-main, #f1f5f9);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-admin-logout-btn:hover {
+  background: rgba(168, 85, 247, 0.28);
+  border-color: rgba(192, 132, 252, 0.8);
+  color: #ffffff;
+}
+
+@media (max-width: 991.98px) {
+  .nav-admin-logout-btn {
+    margin-left: 0;
+    margin-top: 0.65rem;
+    width: 100%;
+  }
+}

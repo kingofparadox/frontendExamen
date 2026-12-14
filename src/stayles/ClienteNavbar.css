@@ -1,0 +1,90 @@
+.nav-carrito-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--border-strong, rgba(241, 245, 249, 0.22));
+  border-radius: var(--radius-sm, 8px);
+  background: var(--bg-surface-alt, #1b202e);
+  color: var(--text-main, #f1f5f9);
+  font-size: 1.1rem;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.nav-carrito-btn:hover {
+  border-color: var(--accent-client, #38bdf8);
+  background: var(--accent-client-soft, rgba(56, 189, 248, 0.14));
+}
+
+.nav-carrito-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  min-width: 20px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--accent-client, #38bdf8);
+  color: #061018;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* Escritorio: links y carrito juntos, pegados a la derecha */
+@media (min-width: 992px) {
+  .nav-cliente .navbar-collapse {
+    margin-left: auto;
+  }
+
+  .nav-carrito-btn {
+    order: 3;
+    margin-left: 0;
+  }
+}
+/* =========================================================
+   ESTILOS PARA EL BOTÓN DE CERRAR SESIÓN Y SALUDO
+   ========================================================= */
+.nav-cliente-sesion {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 8px;
+}
+
+/* Texto "Hola, Juan Andrés 👋" */
+.nav-cliente-saludo {
+  color: var(--text-main, #f1f5f9);
+  font-weight: 500;
+  pointer-events: none; /* Para que no parezca un link clickeable */
+}
+
+/* Botón "Cerrar sesión" */
+.nav-cliente-logout-btn {
+  appearance: none;
+  -webkit-appearance: none;
+  background: var(--bg-surface-alt, #1b202e);
+  color: var(--text-muted, #94a3b8);
+  border: 1px solid var(--border-strong, rgba(241, 245, 249, 0.22));
+  border-radius: var(--radius-sm, 8px);
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-cliente-logout-btn:hover {
+  color: var(--text-main, #f1f5f9);
+  border-color: #ef4444; /* Un toque rojo sutil al pasar el mouse */
+  background: rgba(239, 68, 68, 0.12);
+}
+
+.nav-cliente-logout-btn:active {
+  transform: translateY(1px);
+}

@@ -1,0 +1,143 @@
+.detalle-producto-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.btn-volver {
+  background: transparent;
+  border: none;
+  color: var(--accent-client, #38bdf8);
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  padding: 0;
+}
+
+.btn-volver:hover {
+  text-decoration: underline;
+}
+
+.detalle-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background: var(--bg-surface, #141822);
+  border: 1px solid var(--border-subtle, rgba(255,255,255,0.1));
+  border-radius: 16px;
+  padding: 30px;
+}
+
+@media (max-width: 768px) {
+  .detalle-grid {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+}
+
+.detalle-imagen-principal {
+  width: 100%;
+  aspect-ratio: 1;
+  background: #0c0e14;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.detalle-imagen-principal img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* contain para que no se corte la imagen */
+}
+
+.detalle-miniaturas {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 5px;
+}
+
+.miniatura-btn {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background: #0c0e14;
+  cursor: pointer;
+  overflow: hidden;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.miniatura-btn.activa {
+  border-color: var(--accent-client, #38bdf8);
+}
+
+.miniatura-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detalle-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.detalle-titulo {
+  font-size: 2rem;
+  margin: 0;
+  color: var(--text-main, #f1f5f9);
+}
+
+.detalle-codigo {
+  color: var(--text-muted, #94a3b8);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.detalle-precios {
+  margin: 15px 0;
+}
+
+.detalle-precio-final {
+  font-size: 2.5rem;
+  color: var(--text-main, #f1f5f9);
+}
+
+.detalle-descuento {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-muted, #94a3b8);
+  font-size: 1.1rem;
+}
+
+.badge-descuento {
+  background: #ef4444;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.detalle-stock {
+  font-weight: 600;
+  margin: 10px 0 20px 0;
+}
+
+.text-success { color: #22c55e; }
+.text-danger { color: #ef4444; }
+
+.detalle-btn-agregar {
+  width: 100%;
+  max-width: 300px;
+  padding: 15px;
+  font-size: 1.1rem;
+}

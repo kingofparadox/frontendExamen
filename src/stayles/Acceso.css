@@ -1,0 +1,178 @@
+.acceso-wrapper {
+  width: 100%;
+  max-width: 480px;
+  margin: 32px auto;
+  padding: 28px 24px;
+  background: var(--accent-bg, rgba(128, 128, 128, 0.06));
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.14));
+  border-radius: 12px;
+  box-shadow: var(--shadow, 0 10px 25px rgba(0, 0, 0, 0.25));
+  color: var(--text-h, inherit);
+  box-sizing: border-box;
+}
+
+.acceso-wrapper h2 {
+  margin: 0 0 20px;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.acceso-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.acceso-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.acceso-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.acceso-field label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.acceso-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.18));
+  background: rgba(15, 23, 42, 0.65);
+  color: var(--text-h, #f8fafc);
+  font-size: 0.95rem;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.acceso-input:focus {
+  outline: none;
+  border-color: var(--accent, #6366f1);
+  box-shadow: 0 0 0 3px var(--accent-bg, rgba(99, 102, 241, 0.25));
+}
+
+.acceso-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 4px;
+  cursor: pointer;
+}
+
+.acceso-checkbox {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--accent, #6366f1);
+  cursor: pointer;
+}
+
+.acceso-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.acceso-btn-primary,
+.acceso-btn-secondary {
+  flex: 1 1 140px;
+  padding: 11px 16px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.acceso-btn-primary {
+  border: 1px solid var(--accent-border, var(--accent, #6366f1));
+  background: var(--accent, #6366f1);
+  color: #ffffff;
+}
+
+.acceso-btn-primary:hover:not(:disabled) {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.acceso-btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.acceso-btn-secondary {
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.2));
+  background: var(--social-bg, rgba(255, 255, 255, 0.06));
+  color: var(--text-h, inherit);
+}
+
+.acceso-btn-secondary:hover {
+  border-color: var(--accent, #6366f1);
+  transform: translateY(-1px);
+}
+
+.acceso-response {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.15));
+  background: rgba(0, 0, 0, 0.35);
+  font-size: 0.82rem;
+  text-align: left;
+  overflow-x: auto;
+}
+
+@media (max-width: 540px) {
+  .acceso-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+/* =========================================================
+   ESTILOS PARA EL MODAL FLOTANTE (LOGIN)
+   ========================================================= */
+.admin-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.75); /* Fondo oscuro semitransparente */
+  backdrop-filter: blur(4px); /* Efecto borroso de fondo (opcional) */
+  display: flex;
+  justify-content: center; /* Centra horizontalmente */
+  align-items: center;     /* Centra verticalmente */
+  z-index: 9999;           /* Lo pone por encima de la navbar y todo */
+  padding: 20px;
+}
+
+.admin-modal-card {
+  background-color: var(--bg-surface, #141822); /* Usa el color de tu tema */
+  border: 1px solid var(--border-strong, rgba(255, 255, 255, 0.2));
+  border-radius: 12px;
+  padding: 24px;
+  width: 100%;
+  max-width: 420px; /* Ancho máximo de la tarjeta de login */
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+  animation: aparecerModal 0.3s ease-out;
+}
+
+/* Animación para que aparezca suavemente */
+@keyframes aparecerModal {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
